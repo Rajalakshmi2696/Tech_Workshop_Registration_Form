@@ -1,0 +1,111 @@
+/* Single Color Theme - Green */
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  background-color: #e8f5e9;
+
+  margin: 20;
+
+  padding: 0;
+
+  text-align: center;
+
+}
+
+h1 {
+
+  background-color: #2e7d32;
+
+  color: white;
+
+  padding: 15px;
+
+}
+
+h2 {
+
+  color: #1b5e20;
+
+}
+
+.desc {
+
+  font-size: 18px;
+
+  color: #333;
+
+}
+
+ul {
+
+  list-style-type: none;
+
+  background-color: #c8e6c9;
+
+  padding: 20px;
+
+  width: 60%;
+
+  margin: 20px auto;
+
+  border-radius: 10px;
+
+}
+
+li {
+
+  padding: 8px;
+
+}
+
+form {
+
+  background-color: #f1f8e9;
+
+  padding: 20px;
+
+  width: 60%;
+
+  margin: auto;
+
+  border-radius: 10px;
+
+}
+
+input, select, textarea {
+
+  width: 80%;
+
+  padding: 8px;
+
+  margin: 8px 0;
+
+  border: 1px solid #2e7d32;
+
+  border-radius: 5px;
+
+}
+
+button {
+
+  background-color: #2e7d32;
+
+  color: white;
+
+  border: none;
+
+  padding: 10px 20px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+}
+
+button:hover {
+
+  background-color: #1b5e20;
+
+}

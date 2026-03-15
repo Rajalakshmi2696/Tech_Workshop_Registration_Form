@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <title>Event Registration</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <h1>Tech Workshop Registration</h1>
+
+  <p class="desc">This work shop helps students leam basic Front-End Development using HTML, CSS and JavaScript .</p>
+
+  <h2>Event Information</h2>
+
+  <ul>
+
+    <li><strong>Event Date:</strong> 10 April 2026</li><br>
+
+    <li><strong>Time:</strong> 10:00 AM</li><br>
+
+    <li><strong>Venue:</strong> College Auditorium</li><br>
+
+    <li><strong>Organizer:</strong> Computer Application Department</li><br>
+
+  </ul>
+
+  <form id="registrationForm">
+
+    <fieldset>
+
+      <legend>Personal Information</legend><br>
+
+      <label for="name">Name:</label>
+
+      <input type="text" id="name" name="name" required>
+
+      <br><br>
+
+      <label for="email">Email:</label>
+
+      <input type="email" id="email" name="email" required>
+
+      <br><br>
+
+      <label for="phone">Phone Number:</label>
+
+      <input type="tel" id="phone" name="phone" required>
+
+      <br><br>
+
+      <label for="dob">Date of Birth:</label>
+
+      <input type="date" id="dob" name="dob">
+
+      <br><br>
+
+      Gender:
+
+      <input type="radio" id="male" name="gender" value="Male">
+
+    <label for="male">Male</label><br>
+
+    <input type="radio" id="female" name="gender" value="Female">
+
+    <label for="female">Female</label><br>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+
+      <legend>Event Selection</legend>
+
+      <label for="event">Select Event:</label>
+
+      <select id="event" name="event">
+
+        <option>Workshop</option>
+
+        <option>Seminar</option>
+
+        <option>Hackathon</option>
+
+      </select>
+
+      <br><br>
+
+      Mode of Participation:
+
+      <input type="radio" name="mode" value="Online">
+
+      <label>Online</label>
+
+      <input type="radio" name="mode" value="Offline">
+
+      <label>Offline</label>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+
+      <legend>Additional Details</legend>
+
+      <label for="college">College / Company Name:</label>
+
+      <input type="text" id="college" name="college">
+
+      <br><br>
+
+      <label for="idproof">Upload ID Proof:</label>
+
+      <input type="file" id="idproof" name="idproof">
+
+      <br><br>
+
+      <label for="comments">Comments:</label>
+
+      <br>
+
+      <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
+
+    </fieldset>
+
+    <br>
+
+    <input type="checkbox" required>
+
+    <label>I confirm that the above details are correct.</label>
+
+    <br><br>
+
+    <button type="submit">Submit</button>
+
+    <button type="reset">Reset</button>
+
+  </form>
+
+  <h2 class="table-title">Registered Participants</h2>
+
+  <table id="participantTable" border="1" align="center">
+
+    <tr>
+
+      <th>Name</th>
+
+      <th>Email</th>
+
+      <th>Phone</th>
+
+      <th>Event</th>
+
+      <th>Mode</th>
+
+    </tr>
+
+    <tr>
+
+      <td>Rahul</td>
+
+      <td>rahul@email.com</td>
+
+      <td>9876543210</td>
+
+      <td>Workshop</td>
+
+      <td>Offline</td>
+
+    </tr>
+
+  </table>
+
+  <footer>
+
+    <p><strong>Contact Email:</strong>info@abccollege.edu</p>
+
+    <p><strong>Help Desk Number:</strong> 9876543210</p>
+
+    <p><strong>Support Timing:</strong> 9:00 AM to 4:00 PM (Working Days Only)</p>
+
+    <p>© 2026 Tech Workshop. All Rights Reserved.</p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
